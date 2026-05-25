@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Job Tracker Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Job Tracker Dashboard</h1>
+
+    <!-- Form -->
+    <div class="form-container">
+        <input type="text" id="company" placeholder="Company Name">
+        <input type="text" id="role" placeholder="Role">
+        <select id="status">
+            <option value="Applied">Applied</option>
+            <option value="Interview">Interview</option>
+            <option value="Offer">Offer</option>
+            <option value="Rejected">Rejected</option>
+        </select>
+        <button onclick="addJob()">Add Job</button>
+    </div>
+
+    <!-- Dashboard -->
+    <div class="dashboard">
+        <div class="column" id="Applied">
+            <h2>Applied</h2>
+        </div>
+        <div class="column" id="Interview">
+            <h2>Interview</h2>
+        </div>
+        <div class="column" id="Offer">
+            <h2>Offer</h2>
+        </div>
+        <div class="column" id="Rejected">
+            <h2>Rejected</h2>
+        </div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
